@@ -79,6 +79,12 @@ Production cross-platform mobile routing with Supabase `pgvector + pg_trgm` RAG 
 - Developing a provider-agnostic **Coding Agent** routing across local QLoRA models (`Qwen3-Coder` / `Llama 3.2`) and Anthropic Claude, alongside **FreelanceHub's** dynamic hot-swapped multi-team LoRA serving platform.
 
 <!-- RECENT_ACTIVITY:START -->
+### Recent Repository Updates
+
+- **[ecommerce-project-website](https://github.com/Ahad-Khan25/ecommerce-project-website)** — Full-stack Laravel 12 electronics e-commerce & parcel shipping platform integrated with PayFast Pakistan checkout. *(Blade · updated 2026-12-25)*
+- **[mini-devops-pipeline](https://github.com/Ahad-Khan25/mini-devops-pipeline)** — End-to-end CI/CD & IaC pipeline: GitHub Webhooks, Jenkins, Docker, Terraform AWS EC2, Nginx, Kubernetes self-healing & Bash cron. *(HCL · updated 2026-12-25)*
+- **[Automobile-Route-Tracker](https://github.com/Ahad-Khan25/Automobile-Route-Tracker)** — Multi-tenant real-time transit & fleet tracker in Flutter and Supabase Realtime with Phone OTP, live GPS ETA & 87 automated tests. *(Dart · updated 2026-12-25)*
+- **[MTM-TekKnights-AgenticPlanner](https://github.com/Ahad-Khan25/MTM-TekKnights-AgenticPlanner)** — Single-pass bilingual coordination & budget planning engine pairing structured LLM extraction with deterministic validation & token traces. *(Python · updated 2026-12-25)*
 <!-- RECENT_ACTIVITY:END -->
 
 ---
