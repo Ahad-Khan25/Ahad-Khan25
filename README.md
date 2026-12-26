@@ -81,10 +81,10 @@ Production cross-platform mobile routing with Supabase `pgvector + pg_trgm` RAG 
 <!-- RECENT_ACTIVITY:START -->
 ### Recent Repository Updates
 
-- **[ecommerce-project-website](https://github.com/Ahad-Khan25/ecommerce-project-website)** — Full-stack Laravel 12 electronics e-commerce & parcel shipping platform integrated with PayFast Pakistan checkout. *(Blade · updated 2026-12-25)*
-- **[mini-devops-pipeline](https://github.com/Ahad-Khan25/mini-devops-pipeline)** — End-to-end CI/CD & IaC pipeline: GitHub Webhooks, Jenkins, Docker, Terraform AWS EC2, Nginx, Kubernetes self-healing & Bash cron. *(HCL · updated 2026-12-25)*
-- **[Automobile-Route-Tracker](https://github.com/Ahad-Khan25/Automobile-Route-Tracker)** — Multi-tenant real-time transit & fleet tracker in Flutter and Supabase Realtime with Phone OTP, live GPS ETA & 87 automated tests. *(Dart · updated 2026-12-25)*
-- **[MTM-TekKnights-AgenticPlanner](https://github.com/Ahad-Khan25/MTM-TekKnights-AgenticPlanner)** — Single-pass bilingual coordination & budget planning engine pairing structured LLM extraction with deterministic validation & token traces. *(Python · updated 2026-12-25)*
+- **[cpu_process_manager_agent](https://github.com/Ahad-Khan25/cpu_process_manager_agent)** — Cross-OS Linux resource monitor linking an Ubuntu psutil daemon with a cloud FastAPI decision agent and PID safety guards. *(Python · updated 2026-12-26)*
+- **[AI-Mobile-Detector](https://github.com/Ahad-Khan25/AI-Mobile-Detector)** — Real-time 6-signal computer vision monitor fusing YOLOv8 tracking, MediaPipe, solvePnP 3D head pose, hand landmarks & IoU rules. *(Python · updated 2026-12-26)*
+- **[TekKnights-TechFusionProjectB](https://github.com/Ahad-Khan25/TekKnights-TechFusionProjectB)** — Clinical lab report interpreter using Anthropic Claude, MCP servers & FastAPI for biomarker flagging and patient summaries. *(Python · updated 2026-12-26)*
+- **[Tek-Knights-VisioMAD-Project](https://github.com/Ahad-Khan25/Tek-Knights-VisioMAD-Project)** — Multi-tenant Flutter navigation & AI concierge powered by Supabase pgvector + pg_trgm hybrid RAG, Edge Functions & strict RLS. *(Dart · updated 2026-12-26)*
 <!-- RECENT_ACTIVITY:END -->
 
 ---
