@@ -55,11 +55,11 @@ Production cross-platform mobile routing with Supabase `pgvector + pg_trgm` RAG 
 ### Industry Experience & Client Delivery
 
 - **AI/ML Engineer Intern — Zynvex Solutions** *(Dec 2026 – Present)* · Applied ML/LLM model development, FastAPI inference services, and production client data pipelines.
-- **Software Development Intern (SaaS) — AnchorLogic** *(Jul 2026 – Present)* · Multi-organization SaaS modules, REST APIs, and 1Link interbank OAuth2 payment switch middleware.
-- **DevOps & AI Infrastructure Intern — MinecubeTech** *(Feb 2026 – Present)* · Ubuntu Linux deployments, Dockerized Python/AI workloads, CI/CD automation, and packaged TF-IDF recommender library.
+- **Software Development Intern (SaaS & FinTech) — AnchorLogic** *(Jul 2026 – Oct 2026)* · Multi-organization SaaS modules, REST APIs, and 1Link interbank OAuth2 payment switch middleware.
 - **AI Engineering Intern — DecodeLabs** *(Jul 2026 – Aug 2026)* · Semantic embedding retrieval, NLP preprocessing, and FastAPI inference endpoints.
+- **DevOps & AI Infrastructure Intern — MinecubeTech** *(Feb 2026 – Jun 2026)* · Ubuntu Linux deployments, Dockerized Python/AI workloads, CI/CD automation, and packaged TF-IDF recommender library.
 - **Client & Organizational Engagements (8+ Organizations)** · Delivered production mobile billing suites (*Raja Communications*), clinical AI workflows (*CityLab Diagnostics*), nonprofit & corporate web/CMS platforms (*HopeForward*, *MHM International*), and high-concurrency institutional portals ([UniPortal](https://github.com/Ahad-Khan25/TekKnights-CITE-UniPortal)).
-- **Leadership & Certifications** · Founding President of **FreelanceHub** (4-division engineering & creative organization); certified in Machine Learning, Generative AI, Advanced Python, and ACM Technical Writing.
+- **Certifications** · Certified in Machine Learning Crash Course, Generative AI Crash Course, Python Basic to Advanced, and ACM CUI Wah Technical Writing.
 
 ---
 
@@ -76,7 +76,7 @@ Production cross-platform mobile routing with Supabase `pgvector + pg_trgm` RAG 
 ### Currently Building
 
 - Expanding **ICARUS Gateway** from discrete-event simulation into a live FastAPI + multi-adapter vLLM/Ollama serving proxy.
-- Developing a provider-agnostic **Coding Agent** routing across local QLoRA models (`Qwen3-Coder` / `Llama 3.2`) and Anthropic Claude, alongside **FreelanceHub's** dynamic hot-swapped multi-team LoRA serving platform.
+- Developing a provider-agnostic **Coding Agent** routing across local QLoRA models (`Qwen3-Coder` / `Llama 3.2`) and Anthropic Claude and a frozen-base dynamic LoRA adapter serving router.
 
 <!-- RECENT_ACTIVITY:START -->
 ### Recent Repository Updates
